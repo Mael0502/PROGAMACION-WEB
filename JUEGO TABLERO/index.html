@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captura el Tablero</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Captura el Tablero</h1>
+        
+        <div id="setup">
+            <p>Configura tu partida:</p>
+            <label>Tamaño (Y x Y): <input type="number" id="gridSize" value="10" min="5" max="20"></label>
+            <div class="color-selection">
+                <p>Elige tu color:</p>
+                <button onclick="startGame('white')" class="btn-choice white-btn">Blanco</button>
+                <button onclick="startGame('black')" class="btn-choice black-btn">Negro</button>
+            </div>
+        </div>
+
+        <div id="game-area" class="hidden">
+            <div id="status">Tu turno</div>
+            <div id="board"></div>
+            <button id="reset-btn">Nueva Partida</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

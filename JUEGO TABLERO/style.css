@@ -1,0 +1,62 @@
+:root {
+    --bg-color: #2c3e50;
+    --cell-size: clamp(25px, 5vw, 45px); /* Se ajusta al tamaño de pantalla */
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.container { text-align: center; max-width: 600px; }
+
+#board {
+    display: grid;
+    gap: 3px;
+    background-color: #34495e;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 20px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.cell {
+    width: var(--cell-size);
+    height: var(--cell-size);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s;
+}
+
+.cell:hover { transform: scale(1.05); z-index: 10; }
+
+.hidden { display: none; }
+
+#status { 
+    margin: 15px 0; 
+    font-weight: bold; 
+    font-size: 1.4rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+button {
+    padding: 12px 24px;
+    margin: 8px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background: #3498db;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover { background: #2980b9; transform: translateY(-2px); }
+
+.white-btn { background: #ecf0f1; color: #2c3e50; }
+.black-btn { background: #000; color: #fff; }
